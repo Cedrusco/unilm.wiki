@@ -61,6 +61,7 @@
 * Sample Request
 ~~~
 {
+    "testing": <optional if set to true will only return Reached Endpoint>
     "template_id":"test-id"
     "img": <img in base-64>
 }
